@@ -1,0 +1,1 @@
+OSS_CONFIG_DEFAULT={"region":"oss-cn-hangzhou","accessKeyId":"test-key-id","accessKeySecret":"test-key-secret","bucket":"test-bucket","endpoint":"oss-cn-hangzhou.aliyuncs.com"}
